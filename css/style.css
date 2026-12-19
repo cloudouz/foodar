@@ -1,0 +1,139 @@
+/* Foodar — global styles. One font family and palette used on every page. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #fffaf2;
+  color: #222222;
+  line-height: 1.5;
+}
+
+/* Advertisement banner (revealed by JavaScript after 5 seconds) */
+#ad-banner {
+  display: none;
+  background-color: #b3392e;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 16px;
+  font-weight: bold;
+}
+#ad-banner a { color: #ffe9a8; }
+
+/* Header */
+header {
+  background-color: #ffffff;
+  border-bottom: 3px solid #b3392e;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #b3392e;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+.logo span { color: #2e7d32; }
+
+/* Navigation — no bullet points */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 18px;
+}
+nav a {
+  color: #222222;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover { color: #b3392e; text-decoration: underline; }
+
+main { max-width: 900px; margin: 0 auto; padding: 24px 20px 40px; }
+
+/* Home hero image with centered text */
+.hero { position: relative; text-align: center; }
+.hero img { width: 100%; max-height: 420px; object-fit: cover; display: block; }
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 16px 28px;
+  border-radius: 8px;
+  width: 80%;
+}
+.hero-text h1 { margin: 0 0 8px; font-size: 40px; }
+.hero-text p { margin: 0; font-size: 19px; }
+
+/* Centered zip finder on the home page */
+.zip-finder { text-align: center; margin-top: 32px; }
+.zip-finder form { display: inline-block; }
+.zip-finder input[type="number"] {
+  padding: 10px;
+  font-size: 16px;
+  width: 200px;
+}
+button, input[type="submit"] {
+  background-color: #2e7d32;
+  color: #ffffff;
+  border: none;
+  padding: 11px 22px;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+  border-radius: 4px;
+}
+button:hover, input[type="submit"]:hover { background-color: #256528; }
+#zip-message { font-weight: bold; margin-top: 14px; min-height: 24px; }
+
+/* About page — all text centered */
+.about-page { text-align: center; }
+
+/* Forms */
+form .field { margin-bottom: 14px; }
+label { display: block; font-weight: bold; margin-bottom: 4px; }
+fieldset {
+  border: 2px solid #b3392e;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  padding: 16px;
+}
+legend { font-weight: bold; color: #b3392e; padding: 0 6px; }
+input[type="text"], input[type="email"], input[type="password"],
+input[type="number"], select {
+  width: 100%;
+  padding: 12px; /* additional padding on form inputs */
+  font-size: 16px;
+  font-family: inherit;
+  border: 1px solid #999999;
+  border-radius: 4px;
+}
+.radio-group label { display: inline-block; font-weight: normal; margin-right: 16px; }
+.total-line { font-size: 22px; font-weight: bold; }
+#request-message { font-weight: bold; color: #2e7d32; }
+
+/* Footer */
+footer {
+  background-color: #222222;
+  color: #f5f5f5;
+  text-align: center;
+  padding: 18px 20px;
+}
+footer ul {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+footer a { color: #ffe9a8; text-decoration: none; }
+footer a:hover { text-decoration: underline; }

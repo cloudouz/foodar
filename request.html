@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Food<span>ar</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="request.html">Request</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Submit Your Request</h1>
+    <p>Fill out the form below and Foodar will handle the rest. Your total updates
+       automatically as you choose a food style and a tip.</p>
+
+    <form id="request-form" action="#" method="post">
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+      </div>
+
+      <div class="field">
+        <label for="restaurant">Restaurant</label>
+        <input type="text" id="restaurant" name="restaurant" placeholder="Name of the restaurant" required>
+      </div>
+
+      <fieldset>
+        <legend>Food Style</legend>
+        <div class="radio-group">
+          <label><input type="radio" name="foodStyle" value="5" checked> Classic — $5.00</label>
+          <label><input type="radio" name="foodStyle" value="7"> Premium — $7.00</label>
+          <label><input type="radio" name="foodStyle" value="10"> Royal — $10.00</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tip</legend>
+        <div class="radio-group">
+          <label><input type="radio" name="tip" value="10" checked> 10%</label>
+          <label><input type="radio" name="tip" value="15"> 15%</label>
+          <label><input type="radio" name="tip" value="20"> 20%</label>
+        </div>
+      </fieldset>
+
+      <p class="total-line">Total: <span id="total">$5.50</span></p>
+
+      <input type="submit" value="Request">
+      <p id="request-message"></p>
+    </form>
+  </main>
+
+  <footer>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="request.html">Request</a></li>
+    </ul>
+    <p>&copy; 2026 Foodar. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

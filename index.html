@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="ad-banner">
+    Advertisement: New to Foodar? Get 20% off your first request —
+    <a href="register.html">register today!</a>
+  </div>
+
+  <header>
+    <a class="logo" href="index.html">Food<span>ar</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="request.html">Request</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/food.jpg" alt="A table spread with a burger, salad, pasta, and fresh bread">
+      <div class="hero-text">
+        <h1>Find a driver near you!</h1>
+        <p>Hungry? Foodar delivers your favorite restaurant food right to your door.</p>
+      </div>
+    </section>
+
+    <section class="zip-finder">
+      <h2>Check your ZIP code</h2>
+      <p>Enter your ZIP code to see if Foodar serves your city.
+         (Try 10001, 60601, 73301, 90012, or 94110.)</p>
+      <form id="zip-form">
+        <input type="number" id="zip" name="zip" placeholder="Enter ZIP code" required>
+        <button type="submit">Go</button>
+      </form>
+      <p id="zip-message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="request.html">Request</a></li>
+    </ul>
+    <p>&copy; 2026 Foodar. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
